@@ -56,18 +56,18 @@
     "sw.oregano": "Oregano",
 
     "range.eyebrow": "Products",
-    "range.title": "Everything for the filling room, the smokehouse and the spice room",
-    "range.lead": "Six product groups cover the production of sausages, cured and cooked meat products. Call sales for exact calibres, pack sizes and prices.",
+    "range.title": "Everything for making sausages, cooked and cured meat products",
+    "range.lead": "Six product groups, from casings and spices to additives and consumables. Call sales for exact calibres, pack sizes and prices.",
 
     "r1.title": "Natural casings",
-    "r1.text": "Salted sheep, hog and beef casings, calibrated and graded by quality. In hanks, on reels or shirred, ready for the filler.",
+    "r1.text": "Salted sheep, hog and beef casings, calibrated and graded by quality. In hanks or pre-tubed, ready for the stuffer.",
     "r1.t1": "Sheep 22/24, 24/26",
     "r1.t2": "Hog 28/30 to 42/44",
     "r1.t3": "Beef 36/38 to 50/55",
     "r1.t4": "10 m retail packs",
 
     "r2.title": "Collagen and artificial casings",
-    "r2.text": "Edible collagen casings for fresh and cooked sausages, and collagen casings for dry and smoked products, straight or ring-shaped.",
+    "r2.text": "Edible collagen casings for fresh and cooked sausages, and collagen casings for dry and smoked products, straight or curved for horseshoe sausages.",
     "r2.t1": "Edible Ø 14–34 mm",
     "r2.t2": "Collagen casings",
     "r2.t3": "Cellulose casings",
