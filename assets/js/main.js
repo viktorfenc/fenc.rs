@@ -114,6 +114,13 @@
     "p4.title": "Own delivery fleet",
     "p4.text": "We deliver across Serbia with our own vehicles. Customers in the region receive goods with complete export documents.",
 
+    "ph.fleet": "Our warehouse and delivery vans, Bukovački put 98, Petrovaradin",
+    "ph.fleetalt": "The Fenc Company building with its sign and eight white delivery vans in the car park at sunset",
+    "ph.in": "Goods in and out",
+    "ph.inalt": "The Fenc Company warehouse entrance with its roller door, lit at dusk",
+    "ph.summer": "Warehouse, cold store and customs warehouse at one address",
+    "ph.summeralt": "The Fenc Company warehouse behind a field of sunflowers",
+
     "q.markaria": "Identification mark of the facility: RS 21040",
     "q.marknote": "Identification mark of our facility, Bukovački put 98, Petrovaradin",
     "q.eyebrow": "Quality and food safety",
