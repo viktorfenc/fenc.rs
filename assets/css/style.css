@@ -698,6 +698,11 @@ ul, ol { list-style: none; }
   text-decoration: none;
 }
 .chip:hover { border-color: var(--blue); color: var(--blue-deep); background: var(--blue-wash); }
+/* Ikonice na dugmićima kontakta: telefon i pošta u plavoj boji sajta, Viber i WhatsApp u svojim bojama. */
+.chip { gap: 7px; }
+.chip .ico { width: 17px; height: 17px; color: var(--blue); }
+.chip .ico-viber { color: #7360f2; }
+.chip .ico-wa { color: #25d366; }
 
 @media (max-width: 1000px) {
   .contacts { grid-template-columns: repeat(2, minmax(0, 1fr)); }

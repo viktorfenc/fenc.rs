@@ -34,7 +34,7 @@
     "hero.title": "Spices, additives and casings for the meat industry",
     "hero.lead": "For three decades we have supplied meat processors, butchers and retailers in Serbia and the region. We import directly from producers, keep stock in Petrovaradin and deliver with our own vehicles.",
     "hero.call": "Call sales",
-    "hero.browse": "See our products",
+    "hero.contacts": "Other contacts",
 
     "fact.years": "years in business",
     "fact.vet": "veterinary approval number of our facility",
@@ -61,7 +61,7 @@
 
     "r1.title": "Natural casings",
     "r1.text": "Salted sheep, hog and beef casings, calibrated and graded by quality. In hanks or pre-tubed, ready for the stuffer.",
-    "r1.t1": "Sheep 22/24, 24/26",
+    "r1.t1": "Sheep 18/20 to 26/28",
     "r1.t2": "Hog 28/30 to 42/44",
     "r1.t3": "Beef 36/38 to 50/55",
     "r1.t4": "10 m retail packs",
